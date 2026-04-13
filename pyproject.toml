@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "local-test-coverage-reporter"
+version = "0.1.0"
+description = "A lightweight CLI tool that scans, runs, and visualizes local code coverage reports with threshold enforcement."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "click", "coverage.py", "jinja2"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/local-test-coverage-reporter"
